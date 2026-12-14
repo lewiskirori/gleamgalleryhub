@@ -77,7 +77,7 @@ const CarCard = ({ car } : CarCardProps) => {
 
                     <div className="flex flex-col justify-center items-center gap-2">
                         <Image src="/fuel-tank.svg" 
-                            width={25}
+                            width={45}
                             height={25}
                             alt="Gas-Tank"
                         />
